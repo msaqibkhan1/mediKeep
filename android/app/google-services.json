@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "542000087124",
+    "project_id": "medikeep-83995",
+    "storage_bucket": "medikeep-83995.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:542000087124:android:bba057503ba49f650d2dc1",
+        "android_client_info": {
+          "package_name": "com.mskhan.medikeep"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBNCBGerQ2S8Pa75QNEleWXsSZ5cRrTGOc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
