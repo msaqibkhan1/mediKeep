@@ -1,4 +1,3 @@
-
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -29,24 +28,14 @@ Future<void> main() async {
 
   // Check onboarding status
   final prefs = await SharedPreferences.getInstance();
-  final onboardingCompleted =
-      prefs.getBool('onboarding_completed') ?? false;
+  final onboardingCompleted = prefs.getBool('onboarding_completed') ?? false;
 
   // Launch Application
-  runApp(
-    ProviderScope(
-      child: MyApp(
-        onboardingCompleted: onboardingCompleted,
-      ),
-    ),
-  );
+  runApp(ProviderScope(child: MyApp(onboardingCompleted: onboardingCompleted)));
 }
 
 class MyApp extends ConsumerWidget {
-  const MyApp({
-    super.key,
-    required this.onboardingCompleted,
-  });
+  const MyApp({super.key, required this.onboardingCompleted});
 
   final bool onboardingCompleted;
 
@@ -75,9 +64,7 @@ class MyApp extends ConsumerWidget {
             ),
           ),
         ),
-        colorScheme: ColorScheme.fromSeed(
-          seedColor: Colors.deepPurple,
-        ),
+        colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
       routerConfig: route,
     );

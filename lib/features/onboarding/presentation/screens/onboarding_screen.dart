@@ -61,11 +61,7 @@ class OnboardingScreen extends StatelessWidget {
                 ),
               ],
             ),
-            child: Icon(
-              icon,
-              size: 62,
-              color: primaryColor,
-            ),
+            child: Icon(icon, size: 62, color: primaryColor),
           ),
           // Floating accent badge
           if (secondaryIcon != null)
@@ -85,11 +81,7 @@ class OnboardingScreen extends StatelessWidget {
                     ),
                   ],
                 ),
-                child: Icon(
-                  secondaryIcon,
-                  size: 18,
-                  color: Colors.white,
-                ),
+                child: Icon(secondaryIcon, size: 18, color: Colors.white),
               ),
             ),
         ],
@@ -137,11 +129,7 @@ class OnboardingScreen extends StatelessWidget {
         gradient: LinearGradient(
           begin: Alignment.topCenter,
           end: Alignment.bottomCenter,
-          colors: [
-            tintColor.withOpacity(0.45),
-            Colors.white,
-            Colors.white,
-          ],
+          colors: [tintColor.withOpacity(0.45), Colors.white, Colors.white],
           stops: const [0.0, 0.55, 1.0],
         ),
       ),
@@ -201,7 +189,10 @@ class OnboardingScreen extends StatelessWidget {
                       height: 1.55,
                     ),
                   ),
-                  _buildFeatureChip('Verified Health Info', const Color(0xFF4F46E5)),
+                  _buildFeatureChip(
+                    'Verified Health Info',
+                    const Color(0xFF4F46E5),
+                  ),
                 ],
               ),
               image: _buildHeroIcon(
