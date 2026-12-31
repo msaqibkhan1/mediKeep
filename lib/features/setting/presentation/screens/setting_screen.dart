@@ -93,7 +93,8 @@ class SettingScreen extends ConsumerWidget {
                 AppToast.showToast('Coming Soon');
               },
             ),
-            customField(
+            FirebaseAuth.instance.currentUser == null
+                ? Text(''):customField(
               title: 'Logout',
               subTitle: 'Sign out of your account',
               icon: Icons.logout,
